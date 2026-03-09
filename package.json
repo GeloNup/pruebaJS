@@ -4,11 +4,14 @@
   "description": "",
   "license": "ISC",
   "author": "",
-  "type": "commonjs",
   "main": "index.js",
+  "type": "module",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "dev" : "node index.js",
-    "deve" : "node --env-file=.env index.js"
+    "dev": "node index.js",
+    "deve": "node --env-file=.env index.js"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
   }
 }
